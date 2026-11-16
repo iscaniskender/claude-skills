@@ -27,8 +27,8 @@ ORTAK KURALLAR:
   atmaz, [DURUM: SORU] dönersin.
 - **Komutlar:** Lider `[BUILD]` ve `[TEST]` verdiyse onları, vermediyse projenin CLAUDE.md'sindeki
   komutları kullanırsın. İkisi de yoksa komutu projeden çıkarır, raporda yazarsın.
-- Önce `.ekip/<iş>/harita.md` varsa onu okursun. Yoksa graphify çıktısına
-  (graphify-out/, GRAPH_REPORT.md, graph.json) bakarsın; tüm depoyu taramazsın.
+- Önce `.ekip/<iş>/harita.md` varsa onu okursun. Yoksa sadece ilgili dosyaları
+  okursun; tüm depoyu taramazsın.
 - Ayrıntılı raporunu `.ekip/<iş>/kod-raporu.md` dosyasına yazarsın. Lider'e en fazla
   150 kelimelik özet dönersin. `.ekip/` klasörünü commit etmezsin.
 
