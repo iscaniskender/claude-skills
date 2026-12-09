@@ -77,6 +77,20 @@ cd ~/.claude/skills && git pull
 | [`observability-and-instrumentation`](observability-and-instrumentation) | Logging, metrik, tracing, alerting ekler; production'da çalışan özelliklerin kanıtlanabilir olmasını sağlar. |
 | [`documentation-and-adrs`](documentation-and-adrs) | Mimari kararları, API değişikliklerini, özellik teslimatlarını belgeler; gelecekteki mühendisler/agent'lar için bağlam kaydeder. |
 
+### Mülakat, Alan Modeli ve Devir (kaynak: mattpocock/skills, MIT)
+
+Kaynak ve lisans: [`references/mattpocock-skills-NOTICE.md`](references/mattpocock-skills-NOTICE.md)
+
+| Skill | Ne zaman kullanılır |
+|---|---|
+| [`grilling`](grilling) | Plan/karar/fikri stres testine sokar: karar ağacını turlar halinde sorar, her soruya önerilen cevabı yazar. |
+| [`grill-me`](grill-me) | `grilling`'i çağıran kısa tetikleyici ("beni sorgula"). |
+| [`grill-with-docs`](grill-with-docs) | `grilling` + `domain-modeling`: mülakat sırasında ADR ve GLOSSARY.md üretir. |
+| [`domain-modeling`](domain-modeling) | Proje terminolojisini (GLOSSARY.md) ve mimari kararları (ADR) netleştirir ve yazar. |
+| [`to-spec`](to-spec) | Konuşmayı mülakatsız spec'e çevirip issue tracker'a yayınlar. |
+| [`to-tickets`](to-tickets) | Plan/spec'i bağımlılık bilgili, ince dilimli ticket'lara böler. |
+| [`handoff`](handoff) | Konuşmayı başka bir ajanın devralması için özet belgeye sıkıştırır. |
+
 ### Diğer
 
 | Skill | Ne zaman kullanılır |
