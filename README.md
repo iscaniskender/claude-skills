@@ -87,6 +87,18 @@ cd ~/.claude/skills && git pull
 | [`test-driven-development-2`](test-driven-development-2) | `test-driven-development`'ın alternatif sürümü (aynı `name`, daha kısa açıklama); hangisini kullanacağına göre birini seç. |
 | [`writing-skills`](writing-skills) | Yeni skill oluştururken, mevcut skill'leri düzenlerken veya dağıtımdan önce skill'lerin çalıştığını doğrularken kullanılır. |
 
+### UI / UX ve Tasarım
+
+| Skill | Ne zaman kullanılır |
+|---|---|
+| [`ui-ux-pro-max`](ui-ux-pro-max) | Arayüz tasarlarken, incelerken veya düzeltirken; stil, renk, yazı tipi, erişilebilirlik ve teknolojiye özel öneriler için yerel aranabilir veri. |
+| [`ui-styling`](ui-styling) | shadcn/ui ve Tailwind ile bileşen, tema, koyu mod ve görsel tasarım. |
+| [`design`](design) | Logo, kurumsal kimlik, ikon, banner, sosyal medya görselleri. Görsel üretimi `google-genai`, `pillow` ve bir API anahtarı ister. |
+| [`design-system`](design-system) | Tasarım token'ları, bileşen tanımları, sunum slaytları. |
+| [`brand`](brand) | Marka dili, görsel kimlik, marka uyumu. |
+| [`banner-design`](banner-design) | Sosyal medya, reklam, web ve baskı banner'ları. |
+| [`slides`](slides) | Chart.js'li HTML sunumlar. |
+
 ## Agent'lar
 
 Subagent tanımları `agents/` altında, her ekip kendi klasöründe durur. Skill değildirler;
@@ -95,6 +107,21 @@ kurulum betiği ile `~/.claude/agents` (ve varsa komutları `~/.claude/commands`
 | Klasör | Ne yapar |
 |---|---|
 | [`agents/ekip`](agents/ekip) | Modlu geliştirme ekibi: Takım Lideri (`/ekip` komutu) işin boyutuna göre S/M/L seçer. S/M'de Kod Uzmanı + İnceleyici (2 subagent), L'de PRD, Mimar, Test, Kod, Güvenlik, Kod Kontrol; isteğe bağlı Yayın Uzmanı (PR). Kod yazmadan `/ekip incele <dal\|pr no\|calisma>` ve `/ekip analiz <soru>`. Ana dal ve korumalı dallar projedeki `.claude/ekip.json` ile ayarlanır. Kurulum: `sh agents/ekip/install.sh` (proje yolu verilirse izin kısıtlarını da ekler). |
+
+## Kaynaklar
+
+Güncellerken ilgili klasörü kaynağındaki son haliyle değiştirin.
+
+| Kaynak | Skill'ler |
+|---|---|
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (`57d90c8`) | api-and-interface-design, browser-testing-with-devtools, ci-cd-and-automation, code-review-and-quality, code-simplification, context-engineering, debugging-and-error-recovery, deprecation-and-migration, documentation-and-adrs, doubt-driven-development, frontend-ui-engineering, git-workflow-and-versioning, idea-refine, incremental-implementation, interview-me, observability-and-instrumentation, performance-optimization, planning-and-task-breakdown, security-and-hardening, shipping-and-launch, source-driven-development, spec-driven-development, test-driven-development, using-agent-skills, `references/` |
+| [obra/superpowers](https://github.com/obra/superpowers) (`522986d`) | brainstorming, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, test-driven-development-2 (kaynakta `test-driven-development`), using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (`4c3e245`, MIT) | ui-ux-pro-max, ui-styling, design, design-system, brand, banner-design, slides |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (`658a9d0`) | i-have-adhd (`install.sh` ve `always-on.sh` bu repoya ait) |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) (`aa68c18`) | find-skills |
+| [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) (`2c60614`) | karpathy-guidelines |
+| [wentong2022-arch/flowforge-skill](https://github.com/wentong2022-arch/flowforge-skill) (`7a210cc`) | FlowForge |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | codebase-memory (kurulu programın sürümüyle uyumlu tutulur; program güncellenince metin `src/cli/cli.c` içinden alınır) |
 
 ---
 
@@ -109,3 +136,5 @@ kurulum betiği ile `~/.claude/agents` (ve varsa komutları `~/.claude/commands`
 *2026-10-24: `find-skills` skill'i [vercel-labs/skills](https://github.com/vercel-labs/skills) reposundan (commit `a80e4c9`) olduğu gibi eklendi.*
 
 *2026-11-04: `agents/ekip`: proje başına ana dal/korumalı dal ayarı (`.claude/ekip.json`), veritabanı değişikliği kuralları ve kontrolleri, `/ekip incele` ve `/ekip analiz` görevleri eklendi.*
+
+*2026-12-16: Tüm skill'ler kaynaklarındaki son sürüme güncellendi; `ui-ux-pro-max` ve yanındaki 6 tasarım skill'i eklendi.*
